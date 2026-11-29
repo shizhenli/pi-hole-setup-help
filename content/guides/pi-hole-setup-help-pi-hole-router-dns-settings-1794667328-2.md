@@ -32,3 +32,5 @@ Run `nslookup example.com` without specifying a server. Check Pi-hole's Query Lo
 ## Roll back if DNS stops working
 
 Restore the previous DHCP DNS values and reconnect the test device. Confirm a known website loads before applying another change. Pi-hole's [post-install guide](https://docs.pi-hole.net/main/post-install/) explains the router DHCP option and available alternatives.
+
+If you need help checking the current DHCP settings before changing the network, [ask for help](/#consult).

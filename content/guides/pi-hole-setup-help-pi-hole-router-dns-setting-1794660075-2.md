@@ -28,3 +28,5 @@ A blocked reply can be an unspecified address, NXDOMAIN, or another result depen
 ## Choose what to change
 
 Keep the current forwarding setup if filtering works and you only need network-wide results. If you need individual client reporting, follow the [direct DHCP setup](/guides/pi-hole-setup-help-pi-hole-router-dns-settings-1794667328-2/). When testing alternatives, save the router's original DNS settings and avoid configuring the router and Pi-hole to use each other as upstream resolvers. See Pi-hole's [router configuration example](https://docs.pi-hole.net/routers/fritzbox/) for how these two setups differ.
+
+If you still cannot tell which resolver handled the query, [ask for help](/#consult) and include the test time and Query Log result.
