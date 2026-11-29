@@ -19,13 +19,13 @@ You installed Pi-hole, pointed your router's DNS at it, and now every device on 
 
 On a client, open a terminal and run `ping 1.1.1.1`. If replies come back, the internet path is fine and DNS is the broken layer. If that fails, stop here and check the router or WAN link instead.
 
-Next run `nslookup example.com`. A timeout or "server can't find" means the client is asking Pi-hole and Pi-hole is not answering. A response with an unexpected server address means the client is still using another DNS server.
+Next run `nslookup example.com` and read the exact result. A timeout means the client received no answer. `Non-existent domain` (NXDOMAIN) is an answer from a DNS server, possibly Pi-hole blocking or forwarding a negative response; it is not the same as no response. A response showing a different server means the client is still using another DNS server. Record the server address and result before changing anything.
 
 ## Check Pi-hole itself
 
-From a machine on the LAN, run `nslookup example.com <pi-hole-ip>`. If this works, Pi-hole resolves correctly and the problem is the router's DHCP DNS handout. If it times out, log into the Pi-hole web interface and confirm the DNS service is running. Check `/etc/resolv.conf` on the Pi-hole host: it must point to a working upstream resolver, not to Pi-hole's own LAN address, or queries loop and fail.
+From a machine on the LAN, run `nslookup example.com <pi-hole-ip>`. If this works, Pi-hole can answer a direct query, but that does not by itself prove the router's DHCP handout is the fault; the router may still forward or rewrite DNS, or the client may have a cached/stale resolver. Check the client's actual DNS server, the router's DHCP DNS setting, and Pi-hole's query log for that client. If the direct query times out, log into the Pi-hole web interface and confirm the DNS service is running. Check `/etc/resolv.conf` on the Pi-hole host: it must point to a working upstream resolver, not to Pi-hole's own LAN address, or queries loop and fail.
 
-Also verify the router's DHCP DNS setting is the Pi-hole IP only, not a secondary public resolver that clients can fall back to.
+Also verify the router's DHCP DNS setting is the Pi-hole IP only, not a secondary public resolver that clients can fall back to. If the router forwards DNS rather than handing Pi-hole directly to clients, confirm that forwarding path and its source address in the Pi-hole query log.
 
 ## Verification test
 
@@ -33,7 +33,7 @@ Renew a client's DHCP lease, then run `nslookup example.com` again. A correct an
 
 ## Rollback
 
-If checks do not isolate the fault, set the router's DHCP DNS back to its previous value and renew leases. Internet returns immediately while you investigate. When a **pi-hole breaks internet** situation is not resolved by these checks,
+If checks do not isolate the fault, set the router's DHCP DNS back to its previous value and renew leases. Internet returns immediately while you investigate. When a **pi-hole breaks internet** situation is not resolved by these checks, include the client's `nslookup` output, the DNS server it used, the router DHCP/forwarding mode, and the matching Pi-hole query-log entry in your request.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
 
