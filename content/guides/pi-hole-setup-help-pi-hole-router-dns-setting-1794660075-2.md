@@ -1,8 +1,8 @@
 ---
-title: "Router DNS Override: Stop Your Router From Handing Out Its Own DNS Instead of Pi-hole"
-description: "Your router is handing out its own DNS instead of Pi-hole. Follow these checks to fix the pi-hole router dns setting and verify clients use Pi-hole."
-seo_title: "Fix Router DNS Override That Bypasses Pi-hole"
-seo_description: "Your router is handing out its own DNS instead of Pi-hole. Follow these checks to fix the pi-hole router dns setting and verify clients use Pi-hole."
+title: "Does Your Router Forward DNS to Pi-hole? Check the Query Log"
+description: "When clients list the router as DNS, use a timed lookup and Pi-hole’s Query Log to distinguish DNS forwarding from a bypass."
+seo_title: "Check Whether a Router Forwards DNS to Pi-hole"
+seo_description: "When clients list the router as DNS, use a timed lookup and Pi-hole’s Query Log to distinguish DNS forwarding from a bypass."
 keywords:
   - "pi-hole router dns setting"
 date: 2026-11-15T18:54:19+08:00
@@ -13,24 +13,18 @@ categories:
 category_slug: "dns-filtering"
 ---
 
-Your router is still advertising its own DNS address to clients, so devices keep bypassing Pi-hole even though the Pi-hole itself looks healthy.
+A client that lists the router as its DNS server tells you where the client sends a query. The router can still forward that query to Pi-hole. Test the route before changing DHCP or disabling the router's DNS proxy.
 
-## Check the DHCP DNS Handout
+## Compare a direct query with the client's normal route
 
-Log in to your router and open the DHCP or LAN settings page. Find the DNS server field that is sent to clients. If it shows the router's LAN IP, auto, or your ISP's resolver, that is the cause. Change it to the Pi-hole's static LAN IP only, then save and reboot the router. After the reboot, reconnect one client and check its DNS server. It should list only the Pi-hole address. If it still shows the router, the router may be forcing its own DNS; look for a setting such as "Use router as DNS" or "DNS proxy" and disable it.
+1. Open Pi-hole's **Query Log**. From one test device, run `nslookup example.com PI_HOLE_IP`, replacing `PI_HOLE_IP` with Pi-hole's LAN address. Look for a matching query in the log. This checks direct reachability to Pi-hole.
+2. On the same device, run a normal lookup without a server argument. Pick a hostname you have not queried recently to reduce the chance that the router serves a cached response. Note the exact hostname and time.
+3. Check the log again. If the query appears under the router's address, the router is forwarding to Pi-hole. If you only see the direct test, repeat with another uncached hostname and check the router's upstream DNS setting before concluding that normal traffic bypasses Pi-hole.
 
-## Confirm the **pi-hole router dns setting** Is Not Overridden
-
-On the Pi-hole, open Settings, then DNS. Note the upstream servers. On the router, make sure no secondary DNS entry points elsewhere. A secondary entry lets clients fall back to a non-Pi-hole resolver. Set the secondary to the Pi-hole address again or leave it blank if the router allows it.
-
-## Verification Test
-
-From a client, run an nslookup for a known blocked domain. The reply should come from the Pi-hole IP and return the Pi-hole block address. Then open the Pi-hole query log and confirm that client's query appears. If the query is missing, the client is still using another DNS server.
-
-## Rollback Note
-
-If the router rejects the Pi-hole address or clients lose internet access, restore the previous DNS entry, reboot the router, and confirm normal browsing before retrying. For guided diagnosis,
+A blocked reply can be an unspecified address, NXDOMAIN, or another result depending on Pi-hole's [blocking mode](https://docs.pi-hole.net/ftldns/blockingmode/). Use the Query Log to verify which resolver handled the request.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
 
-[Ask for help](/#consult).
+## Choose what to change
+
+Keep the current forwarding setup if filtering works and you only need network-wide results. If you need individual client reporting, follow the [direct DHCP setup](/guides/pi-hole-setup-help-pi-hole-router-dns-settings-1794667328-2/). When testing alternatives, save the router's original DNS settings and avoid configuring the router and Pi-hole to use each other as upstream resolvers. See Pi-hole's [router configuration example](https://docs.pi-hole.net/routers/fritzbox/) for how these two setups differ.
