@@ -21,9 +21,11 @@ On a client, open a terminal and run `ping 1.1.1.1`. If replies come back, the i
 
 Next run `nslookup example.com` and read the exact result. A timeout means the client received no answer. `Non-existent domain` (NXDOMAIN) is an answer from a DNS server, possibly Pi-hole blocking or forwarding a negative response; it is not the same as no response. A response showing a different server means the client is still using another DNS server. Record the server address and result before changing anything.
 
-## Check Pi-hole itself
+## Separate the host resolver from Pi-hole's upstream
 
-From a machine on the LAN, run `nslookup example.com <pi-hole-ip>`. If this works, Pi-hole can answer a direct query, but that does not by itself prove the router's DHCP handout is the fault; the router may still forward or rewrite DNS, or the client may have a cached/stale resolver. Check the client's actual DNS server, the router's DHCP DNS setting, and Pi-hole's query log for that client. If the direct query times out, log into the Pi-hole web interface and confirm the DNS service is running. Check `/etc/resolv.conf` on the Pi-hole host: it must point to a working upstream resolver, not to Pi-hole's own LAN address, or queries loop and fail.
+From a machine on the LAN, run `nslookup example.com <pi-hole-ip>`. If this works, Pi-hole can answer a direct query, but that does not by itself prove the router's DHCP handout is the fault; the router may still forward or rewrite DNS, or the client may have a cached/stale resolver. Check the client's actual DNS server, the router's DHCP DNS setting, and Pi-hole's query log for that client.
+
+Inspect the Pi-hole host's own resolver separately from Pi-hole's upstream setting. `/etc/resolv.conf` or systemd-resolved controls how the host resolves names; a host pointing to Pi-hole is not automatically a loop, and changing it does not change Pi-hole's upstream configuration. In the Pi-hole admin UI, check Settings > DNS for the upstream servers Pi-hole forwards to. A loop exists only when Pi-hole forwards to a resolver that sends the query back to Pi-hole (for example, the router forwarding to Pi-hole while Pi-hole forwards to that router). Verify the actual path in the query log: look for the client query, the forwarded query, and the upstream response. If the log shows no forwarded entry, investigate the upstream setting; if it shows a forwarded query but no response, investigate the upstream resolver or network path.
 
 Also verify the router's DHCP DNS setting is the Pi-hole IP only, not a secondary public resolver that clients can fall back to. If the router forwards DNS rather than handing Pi-hole directly to clients, confirm that forwarding path and its source address in the Pi-hole query log.
 
