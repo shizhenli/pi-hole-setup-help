@@ -1,0 +1,40 @@
+---
+title: "Pi-hole Breaks Internet: Diagnose Before You Change DNS Again"
+description: "Clients lose name resolution after pointing DNS to Pi-hole. Follow these checks to confirm whether Pi-hole is the cause, restore internet, and recover safely."
+seo_title: "Pi-hole Breaks Internet: Diagnose DNS Before Changing Settings"
+seo_description: "Clients lose name resolution after pointing DNS to Pi-hole. Follow these checks to confirm whether Pi-hole is the cause, restore internet, and recover safely."
+keywords:
+  - "pi-hole breaks internet"
+date: 2026-11-29T11:05:06+08:00
+publishDate: 2026-11-29T11:05:06+08:00
+draft: false
+categories:
+  - "DNS Filtering"
+category_slug: "dns-filtering"
+---
+
+You installed Pi-hole, pointed your router's DNS at it, and now every device on your LAN has lost name resolution.
+
+## Confirm the failure is DNS, not routing
+
+On a client, open a terminal and run `ping 1.1.1.1`. If replies come back, the internet path is fine and DNS is the broken layer. If that fails, stop here and check the router or WAN link instead.
+
+Next run `nslookup example.com`. A timeout or "server can't find" means the client is asking Pi-hole and Pi-hole is not answering. A response with an unexpected server address means the client is still using another DNS server.
+
+## Check Pi-hole itself
+
+From a machine on the LAN, run `nslookup example.com <pi-hole-ip>`. If this works, Pi-hole resolves correctly and the problem is the router's DHCP DNS handout. If it times out, log into the Pi-hole web interface and confirm the DNS service is running. Check `/etc/resolv.conf` on the Pi-hole host: it must point to a working upstream resolver, not to Pi-hole's own LAN address, or queries loop and fail.
+
+Also verify the router's DHCP DNS setting is the Pi-hole IP only, not a secondary public resolver that clients can fall back to.
+
+## Verification test
+
+Renew a client's DHCP lease, then run `nslookup example.com` again. A correct answer from the Pi-hole IP confirms resolution is restored.
+
+## Rollback
+
+If checks do not isolate the fault, set the router's DHCP DNS back to its previous value and renew leases. Internet returns immediately while you investigate. When a **pi-hole breaks internet** situation is not resolved by these checks,
+
+![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
+
+[Ask for help](/#consult) with your `nslookup` output and router DNS settings.
