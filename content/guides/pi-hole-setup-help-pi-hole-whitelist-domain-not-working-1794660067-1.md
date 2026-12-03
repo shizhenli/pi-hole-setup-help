@@ -33,8 +33,6 @@ Flush the device DNS cache, then run `nslookup thedomain.com` from that device. 
 
 ## Rollback note
 
-If a new regex allow rule causes unexpected results, delete it and restore the previous entry before further testing. If the checks above do not resolve it,
+If a new regex allow rule causes unexpected results, delete it and restore the previous entry before further testing. If the checks above do not resolve it, [ask for help](/#consult) with your Query Log status and list name.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your Query Log status and list name.

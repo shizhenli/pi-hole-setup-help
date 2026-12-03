@@ -30,8 +30,6 @@ After making changes, flush the client DNS cache and reload the domain. In Query
 ## Rollback note
 If a change makes things worse, remove the new allow entry and re-enable any regex rule you disabled. Restore the previous state before trying another approach.
 
-If the status remains unclear,
+If the status remains unclear, [ask for help](/#consult) with your Query Log screenshot and domain details. This **pi-hole whitelist domain not working** issue is usually resolved by matching the exact blocked domain and checking regex overrides.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your Query Log screenshot and domain details. This **pi-hole whitelist domain not working** issue is usually resolved by matching the exact blocked domain and checking regex overrides.

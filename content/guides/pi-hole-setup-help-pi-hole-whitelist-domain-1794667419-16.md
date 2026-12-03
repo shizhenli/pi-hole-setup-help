@@ -31,8 +31,6 @@ From a client on your LAN, flush its DNS cache, then request the domain again. W
 
 If your changes made things worse, remove only the entries you added, save, and restart the DNS resolver from Settings. Your earlier blocklists remain untouched.
 
-One clean way to confirm a **pi-hole whitelist domain** entry is working is to compare the Query Log before and after the test request. If the log still disagrees with your allow entry,
+One clean way to confirm a **pi-hole whitelist domain** entry is working is to compare the Query Log before and after the test request. If the log still disagrees with your allow entry, [ask for help](/#consult) with the exact domain and the matched list name.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with the exact domain and the matched list name.

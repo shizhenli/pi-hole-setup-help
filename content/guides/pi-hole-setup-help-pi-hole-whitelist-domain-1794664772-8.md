@@ -29,8 +29,6 @@ From the affected device, query the domain again and check Query Log. A correct 
 
 ## Rollback note
 
-If a change makes things worse, disable the new entry and run `pihole restartdns` to return to the previous state. Keep a note of what you changed so you can reverse it cleanly. For a second opinion on your **pi-hole whitelist domain** entry,
+If a change makes things worse, disable the new entry and run `pihole restartdns` to return to the previous state. Keep a note of what you changed so you can reverse it cleanly. For a second opinion on your **pi-hole whitelist domain** entry, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

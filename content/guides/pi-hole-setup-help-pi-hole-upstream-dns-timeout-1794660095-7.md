@@ -29,8 +29,6 @@ After changing upstream DNS, flush the client cache (`ipconfig /flushdns` on Win
 
 ## Rollback and recovery
 
-If you cannot restore resolution quickly, point the router's DNS back to its previous setting or disable Pi-hole DHCP DNS handout. Clients will regain internet while you continue diagnosis. For guided help,
+If you cannot restore resolution quickly, point the router's DNS back to its previous setting or disable Pi-hole DHCP DNS handout. Clients will regain internet while you continue diagnosis. For guided help, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

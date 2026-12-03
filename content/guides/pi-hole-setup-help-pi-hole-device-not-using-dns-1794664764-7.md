@@ -31,8 +31,6 @@ From the device, visit several sites, then open Pi-hole's query log and filter b
 
 If you changed router DHCP settings, restore the previous DNS value before finishing, then renew leases on other devices so they are not left with a stale configuration.
 
-If the device still bypasses Pi-hole after these checks,
+If the device still bypasses Pi-hole after these checks, [ask for help](/#consult) with the device model and its current DNS setting.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with the device model and its current DNS setting.

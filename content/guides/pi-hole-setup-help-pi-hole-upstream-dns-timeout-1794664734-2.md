@@ -29,8 +29,6 @@ From the Pi-hole host, run `dig example.com @1.1.1.1` to confirm the upstream it
 
 ## Roll back if needed
 
-If clients still cannot resolve, temporarily set one client's DNS back to the router address to restore its internet. Keep the Pi-hole installed but do not force all clients to it until the upstream test passes. If the checks above do not isolate the timeout,
+If clients still cannot resolve, temporarily set one client's DNS back to the router address to restore its internet. Keep the Pi-hole installed but do not force all clients to it until the upstream test passes. If the checks above do not isolate the timeout, [ask for help](/#consult) with your dig output and DNS settings.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your dig output and DNS settings.

@@ -29,8 +29,6 @@ On a client device, run `nslookup example.com` and note the server address. It s
 
 ## Rollback if Needed
 
-If you need internet back immediately, set your router's DNS back to its previous value and renew client leases. That restores normal browsing while you diagnose Pi-hole separately. For guided recovery,
+If you need internet back immediately, set your router's DNS back to its previous value and renew client leases. That restores normal browsing while you diagnose Pi-hole separately. For guided recovery, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

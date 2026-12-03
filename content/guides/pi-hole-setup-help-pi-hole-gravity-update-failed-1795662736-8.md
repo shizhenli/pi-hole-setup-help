@@ -63,8 +63,6 @@ Replace the IP with your Pi-hole address. A response of `0.0.0.0` or your Pi-hol
 
 ## Rollback note
 
-Before editing, copy the database: `sudo cp /etc/pihole/gravity.db /root/gravity.db.bak`. If the fix worsens resolution, restore it and restart pihole-FTL. If the update still fails after these steps,
+Before editing, copy the database: `sudo cp /etc/pihole/gravity.db /root/gravity.db.bak`. If the fix worsens resolution, restore it and restart pihole-FTL. If the update still fails after these steps, [ask for help](/#consult) with the full `pihole -g` output.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with the full `pihole -g` output.

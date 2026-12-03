@@ -31,8 +31,6 @@ On the affected device, flush its DNS cache, then run `nslookup example.com` aga
 
 If the change causes unexpected blocking, remove the allow entry and restart DNS to return to the previous state. Keep a note of the exact domain and time so you can retry cleanly.
 
-If these checks do not resolve it,
+If these checks do not resolve it, [ask for help](/#consult) with the Query Log entry and your allow entry details.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with the Query Log entry and your allow entry details.

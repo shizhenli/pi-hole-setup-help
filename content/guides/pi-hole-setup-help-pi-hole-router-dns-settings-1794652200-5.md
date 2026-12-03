@@ -31,8 +31,6 @@ Renew the DHCP lease on one client (disconnect and reconnect, or release/renew),
 
 ## Rollback note
 
-If clients lose internet access after the change, temporarily restore the router's previous DNS setting so the household stays online, then retest with a single device before applying it network-wide. For guided diagnosis of your specific **pi-hole router dns settings**,
+If clients lose internet access after the change, temporarily restore the router's previous DNS setting so the household stays online, then retest with a single device before applying it network-wide. For guided diagnosis of your specific **pi-hole router dns settings**, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

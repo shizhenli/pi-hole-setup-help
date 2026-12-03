@@ -31,8 +31,6 @@ After a successful gravity run, query a known ad domain from a LAN client with `
 
 If a recent adlist change caused the failure, disable that list, rerun gravity, and confirm blocking returns before re-enabling it. If gravity still fails, restore your last working list configuration and test again.
 
-If these checks don't restore blocking,
+If these checks don't restore blocking, [ask for help](/#consult) with the gravity output and your dig results.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with the gravity output and your dig results.

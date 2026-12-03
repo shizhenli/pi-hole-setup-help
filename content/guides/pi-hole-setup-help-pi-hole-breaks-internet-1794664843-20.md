@@ -29,8 +29,6 @@ From the client, run `nslookup example.com <Pi-hole-IP>` again after fixing upst
 
 If Pi-hole still cannot resolve, restore the client's previous DNS (often the router) so the household regains internet immediately. Keep Pi-hole installed but stop handing out its address until the upstream issue is fixed. This is the fastest way to recover when **pi-hole breaks internet** for the whole LAN.
 
-If these checks do not isolate the fault,
+If these checks do not isolate the fault, [ask for help](/#consult) with your `pihole status` and `dig` output.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your `pihole status` and `dig` output.

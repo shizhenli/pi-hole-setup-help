@@ -31,8 +31,6 @@ From a client, run `nslookup pi-hole.net`. The server line should show your Pi-h
 
 If clients lose internet after the change, temporarily set the router's DNS back to automatic, renew DHCP on one device, and confirm connectivity before retrying.
 
-If the router still refuses to hand out the Pi-hole address,
+If the router still refuses to hand out the Pi-hole address, [ask for help](/#consult) with your router model and DHCP settings.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your router model and DHCP settings.

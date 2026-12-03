@@ -29,8 +29,6 @@ On the test client, release and renew the lease, or reconnect Wi-Fi. Run `nslook
 
 ## Rollback if clients lose resolution
 
-If clients cannot resolve after the change, set the router DHCP DNS back to its previous value, renew leases, and confirm internet access returns. Then retry with Pi-hole reachable and its own upstream DNS working. If the router refuses a custom DNS value,
+If clients cannot resolve after the change, set the router DHCP DNS back to its previous value, renew leases, and confirm internet access returns. Then retry with Pi-hole reachable and its own upstream DNS working. If the router refuses a custom DNS value, [ask for help](/#consult) before making further changes.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) before making further changes.

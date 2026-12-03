@@ -29,8 +29,6 @@ After fixing space or ownership, run `pihole -g` again. Then test blocking direc
 
 ## Rollback note
 
-If the rebuild corrupts the database, restore the previous copy from `/etc/pihole/gravity.db.bak` (created automatically) and rerun `pihole -g`. If the failure persists after these checks,
+If the rebuild corrupts the database, restore the previous copy from `/etc/pihole/gravity.db.bak` (created automatically) and rerun `pihole -g`. If the failure persists after these checks, [ask for help](/#consult) with the exact `pihole -g` output.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with the exact `pihole -g` output.

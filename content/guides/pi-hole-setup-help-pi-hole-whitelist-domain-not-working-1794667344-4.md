@@ -27,8 +27,6 @@ Restart the Pi-hole DNS service or flush the cache from Settings. On a client, r
 ## Rollback note
 If your change makes things worse, remove the allow entry and restore the previous blocklist state before retesting. Keep a note of what you altered so you can reverse it cleanly.
 
-If the query still returns a blocked address after these checks,
+If the query still returns a blocked address after these checks, [ask for help](/#consult) with your query log output.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your query log output.

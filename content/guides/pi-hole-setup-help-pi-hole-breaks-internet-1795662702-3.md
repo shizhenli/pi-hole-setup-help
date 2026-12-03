@@ -6,6 +6,7 @@ seo_description: "Clients lose name resolution after pointing DNS to Pi-hole. Fo
 keywords:
   - "pi-hole breaks internet"
 date: 2026-11-29T11:05:06+08:00
+lastmod: 2026-11-29T21:35:54+08:00
 publishDate: 2026-11-29T11:05:06+08:00
 draft: false
 categories:

@@ -30,8 +30,6 @@ On the device, visit a site, then open Pi-hole's Query Log and filter by the dev
 ## Rollback note
 If you changed the router's DHCP DNS and other devices lose internet, restore the previous DNS value and reboot the router before retrying.
 
-If the device still bypasses Pi-hole after these checks,
+If the device still bypasses Pi-hole after these checks, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

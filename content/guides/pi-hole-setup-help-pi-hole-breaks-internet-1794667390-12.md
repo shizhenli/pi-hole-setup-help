@@ -25,8 +25,6 @@ In the router's DHCP configuration, set the primary DNS server to your Pi-hole's
 
 ## Verify and recover
 
-After the change, load a website on the test client. If it resolves, the override is fixed. If not, temporarily set the client's DNS back to automatic to restore internet, then recheck the router's DHCP page. This is also your rollback step if the fix disrupts other devices. When the cause is unclear,
+After the change, load a website on the test client. If it resolves, the override is fixed. If not, temporarily set the client's DNS back to automatic to restore internet, then recheck the router's DHCP page. This is also your rollback step if the fix disrupts other devices. When the cause is unclear, [ask for help](/#consult) with your router model and the nslookup output. The key lesson is that **pi-hole breaks internet** only when the router keeps handing out its own DNS, so always verify the DHCP handout before changing Pi-hole settings.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your router model and the nslookup output. The key lesson is that **pi-hole breaks internet** only when the router keeps handing out its own DNS, so always verify the DHCP handout before changing Pi-hole settings.

@@ -25,8 +25,6 @@ After fixing or removing the bad list, run `pihole -g` again and confirm the dom
 
 ## Rollback Note
 
-If a list change breaks resolution, restore your previous list configuration from the web admin or a backup before retesting. If the failure persists after these checks,
+If a list change breaks resolution, restore your previous list configuration from the web admin or a backup before retesting. If the failure persists after these checks, [ask for help](/#consult) with your `pihole -g` output and the failing list URL.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your `pihole -g` output and the failing list URL.

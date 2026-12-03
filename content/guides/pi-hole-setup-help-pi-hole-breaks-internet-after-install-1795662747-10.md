@@ -35,8 +35,6 @@ From a client, run `nslookup pi-hole.net` and confirm it returns an IP using you
 
 ## Rollback Note
 
-If you need immediate internet, set the client's DNS back to automatic (router-provided) or point it to 1.1.1.1 until you finish the checks. For guided help,
+If you need immediate internet, set the client's DNS back to automatic (router-provided) or point it to 1.1.1.1 until you finish the checks. For guided help, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

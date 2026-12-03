@@ -29,8 +29,6 @@ Set Pi-hole's upstream to a public resolver such as 1.1.1.1, save, then rerun `d
 
 ## Rollback
 
-If clients still fail, point one device's DNS back to the router temporarily to restore internet while you finish diagnosis. Do not leave the whole LAN on a broken forwarder. For a guided review of your exact setup,
+If clients still fail, point one device's DNS back to the router temporarily to restore internet while you finish diagnosis. Do not leave the whole LAN on a broken forwarder. For a guided review of your exact setup, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

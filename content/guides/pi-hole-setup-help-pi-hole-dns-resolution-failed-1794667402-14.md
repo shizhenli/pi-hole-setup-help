@@ -31,8 +31,6 @@ Set one client's DNS manually to the Pi-hole IP, then run `nslookup example.com`
 
 If you cannot restore resolution quickly, point the router's DNS back to its previous provider so clients regain internet access. Keep Pi-hole running for diagnosis, then retry with one client before changing the router again.
 
-If the checks point to a configuration you cannot interpret,
+If the checks point to a configuration you cannot interpret, [ask for help](/#consult) with the command outputs.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with the command outputs.

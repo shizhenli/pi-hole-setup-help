@@ -29,8 +29,6 @@ Renew a client lease with `ipconfig /release` then `ipconfig /renew` (or reconne
 
 ## Rollback note
 
-If clients lose internet after the change, set the router DNS back to automatic, renew leases, and confirm connectivity before retrying. For a controlled diagnosis,
+If clients lose internet after the change, set the router DNS back to automatic, renew leases, and confirm connectivity before retrying. For a controlled diagnosis, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ From the device, visit a known ad domain and then open the Pi-hole query log. A 
 
 ## Rollback note
 
-If you changed DHCP servers and devices lose connectivity, re-enable the router DHCP server and restore its previous DNS value, then renew leases. For guided help,
+If you changed DHCP servers and devices lose connectivity, re-enable the router DHCP server and restore its previous DNS value, then renew leases. For guided help, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

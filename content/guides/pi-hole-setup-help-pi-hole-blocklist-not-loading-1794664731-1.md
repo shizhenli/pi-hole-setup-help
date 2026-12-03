@@ -29,8 +29,6 @@ Flush the Pi-hole DNS cache with pihole flush from the command line, then flush 
 
 ## Rollback Note
 
-If you disabled a regex or edited lists during testing, re-enable them one at a time and retest so you do not leave a gap in blocking. If the allow entry still fails after these checks,
+If you disabled a regex or edited lists during testing, re-enable them one at a time and retest so you do not leave a gap in blocking. If the allow entry still fails after these checks, [ask for help](/#consult) with your Query Log output and list configuration.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your Query Log output and list configuration.

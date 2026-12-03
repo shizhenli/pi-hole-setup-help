@@ -35,8 +35,6 @@ From a client, run `nslookup hostname` again and confirm it returns the expected
 
 ## Rollback note
 
-If resolution breaks after your edit, delete the new entry and re-add the previous hostname and IP exactly as they were, then restart DNS again. If the hostname still will not resolve correctly,
+If resolution breaks after your edit, delete the new entry and re-add the previous hostname and IP exactly as they were, then restart DNS again. If the hostname still will not resolve correctly, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

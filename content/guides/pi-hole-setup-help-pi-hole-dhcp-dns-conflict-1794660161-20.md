@@ -35,8 +35,6 @@ After the change, run a DNS lookup from the device (for example, open a new webs
 
 If the device loses connectivity after changing DNS, set it back to automatic and reboot it before making further changes.
 
-If the query log stays empty after these checks,
+If the query log stays empty after these checks, [ask for help](/#consult) with your router model and the device's DNS settings.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your router model and the device's DNS settings.

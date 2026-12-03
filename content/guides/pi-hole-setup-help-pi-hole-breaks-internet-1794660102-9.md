@@ -29,8 +29,6 @@ From the client, run `nslookup example.com <Pi-hole-IP>` again. A valid answer w
 
 ## Roll back if clients remain offline
 
-If clients still cannot resolve, temporarily set their DNS back to the router or a public resolver so the household has internet. Keep Pi-hole running for diagnosis, then compare its query log against a working resolver before re-pointing clients. For a guided review of your exact setup,
+If clients still cannot resolve, temporarily set their DNS back to the router or a public resolver so the household has internet. Keep Pi-hole running for diagnosis, then compare its query log against a working resolver before re-pointing clients. For a guided review of your exact setup, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

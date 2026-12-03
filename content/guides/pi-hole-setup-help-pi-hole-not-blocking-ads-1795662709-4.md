@@ -31,8 +31,6 @@ From a client, run `nslookup doubleclick.net` again. The answer should be the bl
 
 If a recent blocklist or regex change caused the failure, restore the previous list or disable the last regex, then run `pihole restartdns`. If clients lose DNS after your changes, set the router DNS back to its previous value until Pi-hole responds.
 
-If these checks show queries still bypassing Pi-hole,
+If these checks show queries still bypassing Pi-hole, [ask for help](/#consult) with your query log excerpt and client DNS output. This is the controlled diagnosis that confirms why **pi-hole not blocking ads** before you alter more settings.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your query log excerpt and client DNS output. This is the controlled diagnosis that confirms why **pi-hole not blocking ads** before you alter more settings.

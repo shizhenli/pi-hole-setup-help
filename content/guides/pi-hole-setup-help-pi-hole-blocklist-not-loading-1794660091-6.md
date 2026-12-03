@@ -33,8 +33,6 @@ Run `nslookup example.com 192.168.1.10` using your Pi-hole address. A reply with
 
 ## Rollback note
 
-If you added a regex allow rule during testing, remove it and restart the DNS resolver with `pihole restartdns` to return to the previous state. If the whitelist entry does not unblock a domain after these checks, and the **pi-hole blocklist not loading** symptom persists,
+If you added a regex allow rule during testing, remove it and restart the DNS resolver with `pihole restartdns` to return to the previous state. If the whitelist entry does not unblock a domain after these checks, and the **pi-hole blocklist not loading** symptom persists, [ask for help](/#consult) with your query log excerpt.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your query log excerpt.

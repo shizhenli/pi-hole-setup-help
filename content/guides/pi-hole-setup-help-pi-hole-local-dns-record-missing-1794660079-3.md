@@ -31,8 +31,6 @@ Flush the client DNS cache, then resolve the hostname again. A correct reply sho
 
 If a change makes resolution worse, remove the record you just added and restore the previous entry. Keep a note of the original IP so you can revert cleanly.
 
-If these checks do not restore the expected answer,
+If these checks do not restore the expected answer, [ask for help](/#consult) with your record details and test output.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your record details and test output.

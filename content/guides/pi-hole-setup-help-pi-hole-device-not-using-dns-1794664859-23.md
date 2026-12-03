@@ -29,8 +29,6 @@ On the device, visit a site you know is blocked by Pi-hole. If it is blocked, DN
 
 ## Rollback note
 
-If the device loses internet after the change, set its DNS back to automatic, renew the lease, and confirm connectivity before trying again. For guided help,
+If the device loses internet after the change, set its DNS back to automatic, renew the lease, and confirm connectivity before trying again. For guided help, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

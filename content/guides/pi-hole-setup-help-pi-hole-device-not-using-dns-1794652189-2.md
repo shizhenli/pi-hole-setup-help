@@ -27,10 +27,8 @@ On the device, visit a site you have not opened recently, then open the Pi-hole 
 
 ## Rollback note
 
-If a change breaks connectivity, restore the previous DNS or private DNS setting and reconnect. For persistent cases,
+If a change breaks connectivity, restore the previous DNS or private DNS setting and reconnect. For persistent cases, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).
 
 A device that bypasses pi-hole often hides a second DNS entry or a private DNS toggle, so check both before changing anything else.

@@ -25,8 +25,6 @@ If the server is Pi-hole, run `nslookup the-domain.com 127.0.0.1` on the Pi-hole
 
 In Domains, confirm the entry is under Allow and is the exact domain, not a subdomain or typo. Then run `pihole restartdns` to reload lists. Flush the client cache with `ipconfig /flushdns` on Windows or `sudo resolvectl flush-caches` on Linux, and retest with the same nslookup command. A correct allow entry should now return a real IP address, not `0.0.0.0`.
 
-If it still fails, disable regex blocking temporarily and retest to isolate the cause. This is your rollback point: re-enable regex afterward, and remove the allow entry only if you no longer need it. If the result remains unclear,
+If it still fails, disable regex blocking temporarily and retest to isolate the cause. This is your rollback point: re-enable regex afterward, and remove the allow entry only if you no longer need it. If the result remains unclear, [ask for help](/#consult) with your Query Log status line and nslookup output so the **pi-hole whitelist domain not working** case can be diagnosed precisely.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your Query Log status line and nslookup output so the **pi-hole whitelist domain not working** case can be diagnosed precisely.

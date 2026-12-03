@@ -35,8 +35,6 @@ From two different clients, run `nslookup example.com` and confirm both return a
 
 Point the router's DNS back to its previous setting and renew DHCP leases on clients. Internet returns immediately; you can retry Pi-hole later with a controlled test.
 
-If the checks above do not isolate the failure,
+If the checks above do not isolate the failure, [ask for help](/#consult) with your Pi-hole DNS settings and the nslookup output.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your Pi-hole DNS settings and the nslookup output.

@@ -37,8 +37,6 @@ From a client, run `nslookup nas.lan` (or `dig nas.lan`). Expected result: the I
 
 If changes make things worse, re-enable Conditional Forwarding with the correct router IP and domain, or remove the new local record. Keep a note of original settings before editing.
 
-If the loop persists after these checks,
+If the loop persists after these checks, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

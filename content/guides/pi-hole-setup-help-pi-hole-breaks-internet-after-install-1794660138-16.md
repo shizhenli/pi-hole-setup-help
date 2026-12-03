@@ -33,8 +33,6 @@ After correcting the upstream entry, run `dig @127.0.0.1 example.com` on the Pi-
 
 If you cannot restore resolution quickly, set the client's DNS back to the router address to regain internet access, then continue diagnosis. This is why **pi-hole breaks internet after install** is usually an upstream DNS problem, not a Pi-hole defect.
 
-If these checks do not isolate the cause,
+If these checks do not isolate the cause, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

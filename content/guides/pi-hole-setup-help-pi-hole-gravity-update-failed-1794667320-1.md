@@ -33,8 +33,6 @@ From a LAN client, run `nslookup doubleclick.net` against the Pi-hole address. I
 
 ## Rollback note
 
-If the forced rebuild leaves you with an empty database, restore your last known-good backup before changing lists: `pihole -a -r` and select the archive. If you are unsure which state is safe,
+If the forced rebuild leaves you with an empty database, restore your last known-good backup before changing lists: `pihole -a -r` and select the archive. If you are unsure which state is safe, [ask for help](/#consult) before making further changes.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) before making further changes.

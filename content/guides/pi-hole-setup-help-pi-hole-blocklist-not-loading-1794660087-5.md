@@ -31,8 +31,6 @@ After a successful gravity update, run `nslookup doubleclick.net` again. You sho
 
 If disabling a list caused unexpected blocking gaps, re-enable it and instead fix the URL or increase the gravity timeout in Settings > DNS > Advanced. Keep a backup of `/etc/pihole/gravity.db` before major changes.
 
-If these steps do not restore blocking,
+If these steps do not restore blocking, [ask for help](/#consult) with your gravity output and list status.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your gravity output and list status.

@@ -31,8 +31,6 @@ Run `pihole -g` again. When it completes, confirm the domain count is non-zero. 
 
 If the rebuild keeps failing, restore the previous database from backup: `sudo cp /etc/pihole/gravity.db.bak /etc/pihole/gravity.db` and restart with `pihole restartdns`. This returns you to the last working blocklist while you investigate.
 
-If these checks don't restore blocking,
+If these checks don't restore blocking, [ask for help](/#consult) with the exact error line from `pihole -g`.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with the exact error line from `pihole -g`.

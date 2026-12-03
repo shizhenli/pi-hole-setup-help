@@ -35,8 +35,6 @@ From the device, visit a site you know is blocked by a Pi-hole blocklist. It sho
 
 If the device loses connectivity after these changes, set DNS back to Automatic and reconnect to the router's default DNS, then reapply one change at a time.
 
-If queries still do not appear,
+If queries still do not appear, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

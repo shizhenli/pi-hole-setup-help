@@ -33,10 +33,8 @@ On a client, run `nslookup example.com`. A successful response with Pi-hole's IP
 
 ## Rollback if Needed
 
-If clients remain offline, temporarily set the client's DNS back to the router's IP to restore internet. Then revisit Pi-hole's upstream settings. For guided help,
+If clients remain offline, temporarily set the client's DNS back to the router's IP to restore internet. Then revisit Pi-hole's upstream settings. For guided help, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).
 
 Remember: **pi-hole breaks internet after install** is usually an upstream DNS or DHCP handout problem, not a Pi-hole defect.

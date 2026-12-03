@@ -29,8 +29,6 @@ Renew the lease on a client: `ipconfig /release` then `ipconfig /renew` on Windo
 
 ## Rollback if clients lose connectivity
 
-If clients cannot resolve after the change, set the router DNS back to its previous value, renew leases, and confirm internet access returns before retrying. For a guided review of your **pi-hole router dns setting**,
+If clients cannot resolve after the change, set the router DNS back to its previous value, renew leases, and confirm internet access returns before retrying. For a guided review of your **pi-hole router dns setting**, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

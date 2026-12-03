@@ -27,8 +27,6 @@ If space is fine, rebuild the database: `pihole -g -r` (or delete `/etc/pihole/g
 
 If the rebuild fails repeatedly, restore the previous `gravity.db` from your backup (or reinstall the blocklists with `pihole -g` after clearing the list cache). Keep a copy before retrying.
 
-If these steps don't restore blocking,
+If these steps don't restore blocking, [ask for help](/#consult) with your `pihole -g` output and `df -h` result.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your `pihole -g` output and `df -h` result.

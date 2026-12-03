@@ -31,8 +31,6 @@ Open Pi-hole's admin dashboard and go to Query Log. Browse a few websites from t
 
 If you lose internet after changing the router DNS, revert the DHCP DNS field to its previous value (often the router's IP) and save. Reboot the router and renew client leases. This restores connectivity while you diagnose further.
 
-If the override persists after these steps, your router may have a separate DNS override or a firmware quirk. For guided help,
+If the override persists after these steps, your router may have a separate DNS override or a firmware quirk. For guided help, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

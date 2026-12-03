@@ -29,8 +29,6 @@ After a successful `pihole -g`, run `pihole -q doubleclick.net` again and confir
 
 ## Rollback note
 
-If gravity fails after a list change, disable the newly added list, rerun `pihole -g`, and confirm blocking returns before re-enabling it. If the database is corrupted, restore the most recent backup from `/etc/pihole/` rather than deleting files blindly. If these checks do not restore blocking,
+If gravity fails after a list change, disable the newly added list, rerun `pihole -g`, and confirm blocking returns before re-enabling it. If the database is corrupted, restore the most recent backup from `/etc/pihole/` rather than deleting files blindly. If these checks do not restore blocking, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

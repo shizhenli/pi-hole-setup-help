@@ -31,8 +31,6 @@ If you need immediate recovery, set the router DHCP DNS back to the router's add
 
 After fixing DHCP and upstreams, load a fresh site on two clients. Both should resolve and browse normally. If one fails, its lease is stale.
 
-If the checks do not isolate the cause,
+If the checks do not isolate the cause, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

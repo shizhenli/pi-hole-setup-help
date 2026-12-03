@@ -31,8 +31,6 @@ Recreate the record with the exact hostname and intended IP, save, and flush the
 
 If the new record causes conflicts, delete it and restart DNS again; the previous behavior returns. Keep a note of the old value before editing.
 
-If the lookup still bypasses Pi-hole after these checks,
+If the lookup still bypasses Pi-hole after these checks, [ask for help](/#consult) with your lookup output and record screenshot.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your lookup output and record screenshot.

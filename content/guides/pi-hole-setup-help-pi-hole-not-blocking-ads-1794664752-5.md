@@ -30,8 +30,6 @@ After renewal, load a page with obvious ad slots and confirm the Pi-hole query l
 ## Rollback note
 If the LAN loses DNS after the change, restore the router's previous DNS setting and reconnect clients before retrying.
 
-If the client still bypasses Pi-hole after these checks,
+If the client still bypasses Pi-hole after these checks, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

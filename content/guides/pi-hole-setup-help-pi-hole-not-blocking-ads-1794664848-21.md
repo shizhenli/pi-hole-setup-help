@@ -21,8 +21,6 @@ Next, go to Settings > DNS and confirm at least one upstream resolver is selecte
 Also check Settings > Blocking and confirm blocking is enabled, not paused. If it is paused, resume it and repeat the lookup.  
 To verify the fix, run the same lookup again and confirm the blocked address is returned. Then open a page that normally shows ads and confirm the ad domains appear as blocked in Query Logs.  
 If you changed gravity or blocking settings and the result is worse, restore the previous gravity list from a backup or re-enable the last known working list before retesting. If the lookup still returns a public IP after these checks, the issue is likely outside the gravity database, and this is where **pi-hole not blocking ads** becomes a routing or client-DNS question.  
-For a controlled next step,
+For a controlled next step, [ask for help](/#consult) with your Query Log output and gravity status.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with your Query Log output and gravity status.

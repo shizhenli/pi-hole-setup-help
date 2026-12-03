@@ -29,10 +29,8 @@ After correcting the upstream setting, restart Pi-hole's DNS service, then repea
 
 ## Roll back if clients still cannot resolve
 
-If clients remain offline, temporarily set their DNS back to the router address or a public resolver so the household regains internet. Then re-check Pi-hole one step at a time rather than changing multiple settings at once. For guided diagnosis,
+If clients remain offline, temporarily set their DNS back to the router address or a public resolver so the household regains internet. Then re-check Pi-hole one step at a time rather than changing multiple settings at once. For guided diagnosis, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).
 
 Repeat the same check after a restart and confirm the result twice.

@@ -29,8 +29,6 @@ Reconnect the device to Wi-Fi, then load a few new domains. Watch the Pi-hole qu
 
 ## Rollback note
 
-If a change breaks connectivity, set the device back to automatic DNS and reconnect. Then revisit the router handout before retrying. For a guided review,
+If a change breaks connectivity, set the device back to automatic DNS and reconnect. Then revisit the router handout before retrying. For a guided review, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).

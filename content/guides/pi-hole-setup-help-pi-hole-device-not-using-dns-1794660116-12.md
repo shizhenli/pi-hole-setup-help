@@ -29,8 +29,6 @@ Flush the device's DNS cache, reconnect it to Wi-Fi, then load a few new domains
 
 ## Rollback note
 
-If you changed router DHCP settings, restore the previous values before stopping, and re-enable any private DNS you disabled once testing is complete. If queries still do not appear,
+If you changed router DHCP settings, restore the previous values before stopping, and re-enable any private DNS you disabled once testing is complete. If queries still do not appear, [ask for help](/#consult) with the device's DNS settings and a query-log screenshot.
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult) with the device's DNS settings and a query-log screenshot.

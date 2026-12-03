@@ -33,8 +33,6 @@ From a client, run `nslookup yourdomain.com` against the Pi-hole IP. A correct a
 
 ## Rollback note
 
-If changes make things worse, disable the new allow entry, restart DNS, and re-enable your previous working configuration. For guided help,
+If changes make things worse, disable the new allow entry, restart DNS, and re-enable your previous working configuration. For guided help, [ask for help](/#consult).
 
 ![A laptop showing Pi-hole query logs and DNS settings](/images/service-detail-960.webp "Pi-hole query and DNS rollback check")
-
-[Ask for help](/#consult).
