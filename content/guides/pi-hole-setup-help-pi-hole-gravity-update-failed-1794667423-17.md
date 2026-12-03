@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Gravity Update Failed: Restore Ad Blocking on Your Home LAN"
 description: "Queries resolve but ads slip through after a failed gravity update? Follow these checks to restore Pi-hole ad blocking on your home LAN."
-seo_title: "Pi-hole Gravity Update Failed: Fix Ad Blocking | Pi-hole Setup Help"
+seo_title: "Pi-hole Gravity Update Failed: Restore Ad Blocking on Your Home LAN"
 seo_description: "Queries resolve but ads slip through after a failed gravity update? Follow these checks to restore Pi-hole ad blocking on your home LAN."
 keywords:
   - "pi-hole gravity update failed"

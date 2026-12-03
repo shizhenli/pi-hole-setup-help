@@ -1,7 +1,7 @@
 ---
 title: "Fix a Device Bypassing Pi-hole When Router DNS and DHCP Conflict"
 description: "Troubleshoot a single device that still uses another DNS server despite Pi-hole being set up. Check DHCP leases, router DNS handouts, and client overrides to restore expected Pi-hole queries."
-seo_title: "Pi-hole DHCP DNS Conflict: One Device Still Bypasses Pi-hole"
+seo_title: "Fix a Device Bypassing Pi-hole When Router DNS and DHCP Conflict"
 seo_description: "Troubleshoot a single device that still uses another DNS server despite Pi-hole being set up. Check DHCP leases, router DNS handouts, and client overrides to restore expected Pi-hole queries."
 keywords:
   - "pi-hole dhcp dns conflict"

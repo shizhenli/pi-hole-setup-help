@@ -1,7 +1,7 @@
 ---
 title: "Gravity Update Failed and Ads Are Back: A Step-by-Step Recovery"
 description: "Ads are back after a failed gravity update? Follow these checks to diagnose the failure and restore Pi-hole's blocking without breaking DNS."
-seo_title: "Pi-hole Gravity Update Failed: Restore Ad Blocking"
+seo_title: "Gravity Update Failed and Ads Are Back: A Step-by-Step Recovery"
 seo_description: "Ads are back after a failed gravity update? Follow these checks to diagnose the failure and restore Pi-hole's blocking without breaking DNS."
 keywords:
   - "pi-hole gravity update failed"

@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Device Not Using DNS: Fix a Single Device That Still Bypasses Pi-hole"
 description: "One device still uses another DNS server and shows no Pi-hole queries? Follow these checks to restore the expected outcome: a device bypasses pi-hole."
-seo_title: "Pi-hole Device Not Using DNS: Fix One Device Bypassing Pi-hole"
+seo_title: "Pi-hole Device Not Using DNS: Fix a Single Device That Still Bypasses Pi-hole"
 seo_description: "One device still uses another DNS server and shows no Pi-hole queries? Follow these checks to restore the expected outcome: a device bypasses pi-hole."
 keywords:
   - "pi-hole device not using dns"

@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Whitelist Domain Still Blocked: Diagnose the Allow Entry"
 description: "A domain added to the Pi-hole allow list is still blocked. Follow these checks to diagnose the whitelist entry, verify DNS resolution, and restore access without breaking blocking."
-seo_title: "Pi-hole Whitelist Domain Not Working: Fix an Allow Entry That Still Blocks"
+seo_title: "Pi-hole Whitelist Domain Still Blocked: Diagnose the Allow Entry"
 seo_description: "A domain added to the Pi-hole allow list is still blocked. Follow these checks to diagnose the whitelist entry, verify DNS resolution, and restore access without breaking blocking."
 keywords:
   - "pi-hole whitelist domain"

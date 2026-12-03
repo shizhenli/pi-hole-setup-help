@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Blocklist Not Loading: Restore Ad Blocking After a Failed Gravity Update"
 description: "Troubleshoot Pi-hole blocklist not loading when queries resolve but ads slip through. Check gravity status, list health, and DNS cache to restore ad blocking."
-seo_title: "Fix Pi-hole Blocklist Not Loading: Restore Ad Blocking"
+seo_title: "Pi-hole Blocklist Not Loading: Restore Ad Blocking After a Failed Gravity Update"
 seo_description: "Troubleshoot Pi-hole blocklist not loading when queries resolve but ads slip through. Check gravity status, list health, and DNS cache to restore ad blocking."
 keywords:
   - "pi-hole blocklist not loading"

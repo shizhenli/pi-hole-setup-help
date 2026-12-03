@@ -1,7 +1,7 @@
 ---
 title: "Internet Breaks After Pi-hole Install: Quick DNS Resolution Fix"
 description: "Internet breaks after Pi-hole installation? Follow these steps to diagnose and fix pi-hole dns resolution failed on your home LAN."
-seo_title: "Pi-hole DNS Resolution Failed: Fix Internet After Install"
+seo_title: "Internet Breaks After Pi-hole Install: Quick DNS Resolution Fix"
 seo_description: "Internet breaks after Pi-hole installation? Follow these steps to diagnose and fix pi-hole dns resolution failed on your home LAN."
 keywords:
   - "pi-hole dns resolution failed"

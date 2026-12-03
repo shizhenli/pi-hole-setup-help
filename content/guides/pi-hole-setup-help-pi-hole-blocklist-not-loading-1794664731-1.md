@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Blocklist Not Loading: Fix a Whitelist Entry That Still Blocks a Domain"
 description: "A whitelisted domain is still blocked on your Pi-hole home LAN. Follow these checks to confirm the allow entry, clear stale cache, and verify the fix."
-seo_title: "Pi-hole Blocklist Not Loading: Whitelist Entry Still Blocks Domain"
+seo_title: "Pi-hole Blocklist Not Loading: Fix a Whitelist Entry That Still Blocks a Domain"
 seo_description: "A whitelisted domain is still blocked on your Pi-hole home LAN. Follow these checks to confirm the allow entry, clear stale cache, and verify the fix."
 keywords:
   - "pi-hole blocklist not loading"

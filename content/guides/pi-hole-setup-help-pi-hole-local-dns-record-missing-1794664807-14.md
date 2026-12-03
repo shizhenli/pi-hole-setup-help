@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Local DNS Record Missing: Fix a Hostname That Resolves Wrong"
 description: "A local hostname resolves to the wrong address or not at all in Pi-hole. Follow these checks to confirm a missing local DNS record and restore correct resolution."
-seo_title: "Pi-hole Local DNS Record Missing: Fix Wrong Hostname Resolution"
+seo_title: "Pi-hole Local DNS Record Missing: Fix a Hostname That Resolves Wrong"
 seo_description: "A local hostname resolves to the wrong address or not at all in Pi-hole. Follow these checks to confirm a missing local DNS record and restore correct resolution."
 keywords:
   - "pi-hole local dns record missing"

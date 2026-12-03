@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Whitelist Domain Still Blocked: Verify the Entry Before You Change Anything"
 description: "A domain on your Pi-hole allow list is still blocked. Run these checks to confirm the entry, the query path, and the blocklist before changing settings."
-seo_title: "Pi-hole Whitelist Domain Not Working: Fix an Allow Entry That Still Blocks"
+seo_title: "Pi-hole Whitelist Domain Still Blocked: Verify the Entry Before You Change Anything"
 seo_description: "A domain on your Pi-hole allow list is still blocked. Run these checks to confirm the entry, the query path, and the blocklist before changing settings."
 keywords:
   - "pi-hole whitelist domain"

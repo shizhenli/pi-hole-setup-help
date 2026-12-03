@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Allow List Entry Not Unblocking a Domain: Controlled Diagnosis"
 description: "A domain you added to the Pi-hole allow list is still blocked. Follow these controlled checks to confirm whether the entry was saved, matched, or overridden before changing anything else."
-seo_title: "Pi-hole Whitelist Domain Not Working: Fix an Allow Entry That Still Blocks"
+seo_title: "Pi-hole Allow List Entry Not Unblocking a Domain: Controlled Diagnosis"
 seo_description: "A domain you added to the Pi-hole allow list is still blocked. Follow these controlled checks to confirm whether the entry was saved, matched, or overridden before changing anything else."
 keywords:
   - "pi-hole whitelist domain"

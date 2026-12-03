@@ -1,7 +1,7 @@
 ---
 title: "Router Still Hands Out Its Own DNS Instead of Pi-hole"
 description: "Your router keeps giving clients its own DNS instead of Pi-hole. Follow these checks to verify the DHCP DNS handout and restore the expected pi-hole router dns setting."
-seo_title: "Pi-hole Router DNS Setting: Stop the Router Handing Out Its Own DNS"
+seo_title: "Router Still Hands Out Its Own DNS Instead of Pi-hole"
 seo_description: "Your router keeps giving clients its own DNS instead of Pi-hole. Follow these checks to verify the DHCP DNS handout and restore the expected pi-hole router dns setting."
 keywords:
   - "pi-hole router dns setting"

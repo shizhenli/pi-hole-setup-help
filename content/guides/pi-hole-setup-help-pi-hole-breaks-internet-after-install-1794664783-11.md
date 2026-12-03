@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Breaks Internet After Install: Restore DNS with a Controlled Test"
 description: "Clients lose name resolution after pointing DNS at Pi-hole. Follow these checks to isolate the failure, verify DNS, and roll back safely if needed."
-seo_title: "Pi-hole Breaks Internet After Install: Fix DNS Resolution"
+seo_title: "Pi-hole Breaks Internet After Install: Restore DNS with a Controlled Test"
 seo_description: "Clients lose name resolution after pointing DNS at Pi-hole. Follow these checks to isolate the failure, verify DNS, and roll back safely if needed."
 keywords:
   - "pi-hole breaks internet after install"

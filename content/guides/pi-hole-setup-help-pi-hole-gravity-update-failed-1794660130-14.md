@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Gravity Update Failed: Fix Ad Blocking When Queries Still Resolve"
 description: "Pi-hole gravity update failed? Queries still resolve but ads are no longer blocked. Follow these steps to diagnose and restore ad blocking."
-seo_title: "Pi-hole Gravity Update Failed: Restore Ad Blocking"
+seo_title: "Pi-hole Gravity Update Failed: Fix Ad Blocking When Queries Still Resolve"
 seo_description: "Pi-hole gravity update failed? Queries still resolve but ads are no longer blocked. Follow these steps to diagnose and restore ad blocking."
 keywords:
   - "pi-hole gravity update failed"

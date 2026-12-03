@@ -1,7 +1,7 @@
 ---
 title: "One Device Still Bypasses Pi-hole: Pin Down the DNS Leak"
 description: "One device still uses another DNS server and shows no Pi-hole queries? Follow these checks to confirm and fix a single-device DNS bypass on your LAN."
-seo_title: "Pi-hole Device Not Using DNS: Fix One Device Bypassing Pi-hole"
+seo_title: "One Device Still Bypasses Pi-hole: Pin Down the DNS Leak"
 seo_description: "One device still uses another DNS server and shows no Pi-hole queries? Follow these checks to confirm and fix a single-device DNS bypass on your LAN."
 keywords:
   - "pi-hole device not using dns"

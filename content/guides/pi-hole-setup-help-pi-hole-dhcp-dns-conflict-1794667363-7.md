@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole DHCP DNS Conflict: Fix One Device Still Bypassing Pi-hole"
 description: "Troubleshoot a pi-hole dhcp dns conflict where one device still uses another DNS server and shows no Pi-hole queries, with exact checks and a verification test."
-seo_title: "Pi-hole DHCP DNS Conflict: One Device Still Bypasses Pi-hole"
+seo_title: "Pi-hole DHCP DNS Conflict: Fix One Device Still Bypassing Pi-hole"
 seo_description: "Troubleshoot a pi-hole dhcp dns conflict where one device still uses another DNS server and shows no Pi-hole queries, with exact checks and a verification test."
 keywords:
   - "pi-hole dhcp dns conflict"

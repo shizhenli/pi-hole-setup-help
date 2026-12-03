@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Whitelist Domain Still Blocked: One Controlled Diagnosis"
 description: "A domain added to the Pi-hole allow list is still blocked. Run one controlled diagnosis to confirm whether the whitelist entry, DNS path, or cache is responsible, then restore the expected outcome."
-seo_title: "Pi-hole Whitelist Domain Not Working: Fix an Allow Entry That Still Blocks"
+seo_title: "Pi-hole Whitelist Domain Still Blocked: One Controlled Diagnosis"
 seo_description: "A domain added to the Pi-hole allow list is still blocked. Run one controlled diagnosis to confirm whether the whitelist entry, DNS path, or cache is responsible, then restore the expected outcome."
 keywords:
   - "pi-hole whitelist domain"

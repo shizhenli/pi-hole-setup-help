@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole DNS Resolution Failed: Restore Internet After Installation"
 description: "Clients lose name resolution after pointing DNS at Pi-hole. Follow these checks to confirm the failure, test resolution, and roll back if needed."
-seo_title: "Pi-hole DNS Resolution Failed: Fix Internet After Install"
+seo_title: "Pi-hole DNS Resolution Failed: Restore Internet After Installation"
 seo_description: "Clients lose name resolution after pointing DNS at Pi-hole. Follow these checks to confirm the failure, test resolution, and roll back if needed."
 keywords:
   - "pi-hole dns resolution failed"

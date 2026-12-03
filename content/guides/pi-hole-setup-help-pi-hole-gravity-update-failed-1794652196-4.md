@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Gravity Update Failed: Restore Ad Blocking After a Failed Update"
 description: "Pi-hole gravity update failed and ads are no longer blocked? Follow these checks to diagnose the failure, restore blocking, and verify with a test."
-seo_title: "Pi-hole Gravity Update Failed: Fix Ad Blocking | Pi-hole Setup Help"
+seo_title: "Pi-hole Gravity Update Failed: Restore Ad Blocking After a Failed Update"
 seo_description: "Pi-hole gravity update failed and ads are no longer blocked? Follow these checks to diagnose the failure, restore blocking, and verify with a test."
 keywords:
   - "pi-hole gravity update failed"

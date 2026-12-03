@@ -1,7 +1,7 @@
 ---
 title: "Pi-hole Blocklist Not Loading: Restore Ad Blocking After a Failed List Update"
 description: "Queries resolve but known ad domains are no longer blocked? Learn how to diagnose a Pi-hole blocklist not loading and restore ad blocking on your home LAN."
-seo_title: "Fix Pi-hole Blocklist Not Loading: Restore Ad Blocking"
+seo_title: "Pi-hole Blocklist Not Loading: Restore Ad Blocking After a Failed List Update"
 seo_description: "Queries resolve but known ad domains are no longer blocked? Learn how to diagnose a Pi-hole blocklist not loading and restore ad blocking on your home LAN."
 keywords:
   - "pi-hole blocklist not loading"
